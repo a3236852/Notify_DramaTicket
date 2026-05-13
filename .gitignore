@@ -1,0 +1,8 @@
+.venv/
+venv/
+.vscode/
+__pycache__/
+*.pyc
+ngrok
+user_rules.json
+config.json
